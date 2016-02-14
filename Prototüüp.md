@@ -4,7 +4,7 @@ Vaade lehele sisenemisel
 
 Vaade kasutajaks registreerimisel
 
-![](http://www.upload.ee/image/5567021/registreerumine.png)
+![](http://www.upload.ee/image/5567211/registreerumine.png)
 
 Vaade kuulutuse vaatamisel
 
@@ -20,4 +20,4 @@ Vaade kuulutuse otsimisel
 
 Vaade ostukorvis
 
-![](http://www.upload.ee/image/5567028/maksmine.png)
+![](http://www.upload.ee/image/5567214/maksmine.png)
