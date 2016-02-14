@@ -1,6 +1,6 @@
 Vaade lehele sisenemisel
 
-![](http://i.share.pho.to/9f148d1e_l.png)
+![](http://www.upload.ee/image/5567019/esileht.png)
 
 Vaade kasutajaks registreerimisel
 
