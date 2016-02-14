@@ -8,7 +8,7 @@ Vaade kasutajaks registreerimisel
 
 Vaade kuulutuse vaatamisel
 
-![](http://www.upload.ee/image/5567023/kuulutuse_avamine.png)
+![](http://www.upload.ee/image/5567205/kuulutuse_avamine.png)
 
 Vaade kuulutuse lisamisel
 
