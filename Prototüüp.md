@@ -4,20 +4,20 @@ Vaade lehele sisenemisel
 
 Vaade kasutajaks registreerimisel
 
-![](http://i.share.pho.to/27cd34c3_l.png)
+![](http://www.upload.ee/image/5567021/registreerumine.png)
 
 Vaade kuulutuse vaatamisel
 
-![](http://i.share.pho.to/68a4ea38_l.png)
+![](http://www.upload.ee/image/5567023/kuulutuse_avamine.png)
 
 Vaade kuulutuse lisamisel
 
-![](http://i.share.pho.to/40041383_l.png)
+![](http://www.upload.ee/image/5567026/kuulutuse_lisamine.png)
 
 Vaade kuulutuse otsimisel
 
-![](http://i.share.pho.to/2e2d04b5_l.jpeg)
+![](http://www.upload.ee/image/5567027/kuulutuste_otsimine.jpg)
 
 Vaade ostukorvis
 
-![](http://i.share.pho.to/e8231734_l.png)
+![](http://www.upload.ee/image/5567028/maksmine.png)
