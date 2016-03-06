@@ -1,11 +1,11 @@
 ##  Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?
 
-HTML, SQL ....
+HTML, CSS, PHP, mySQL, CodeIgniteri raamistik.
 
 
 ##  Meeskonna ja rolli kirjeldus: 
 
-Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab millega tegelema, sest kuna meil väga palju kogemusi ei ole, siis ei tea praegu täpselt, mis tööülesanded kellele sobivad. Eksperimenteerime ilma juhita(?). Aegajalt ehk saame kokku, et arendada, aga tõenäoliselt enamus tööd teeb igaüks oma kodus.
+Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab millega tegelema, sest kuna meil väga palju kogemusi ei ole, siis ei tea praegu täpselt, mis tööülesanded kellele sobivad. Juhiks on Kauri. Aegajalt ehk saame kokku, et arendada, aga tõenäoliselt enamus tööd teeb igaüks oma kodus.
 
 ## Ajakava
     
