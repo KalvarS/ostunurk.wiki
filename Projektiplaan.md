@@ -12,3 +12,6 @@ Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab mill
 (Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.
     
 Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti. )
+
+## 2. Etapp:
+
