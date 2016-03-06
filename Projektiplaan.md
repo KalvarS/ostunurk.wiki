@@ -1,6 +1,6 @@
 ##  Milliseid tehnoloogiaid ja kodeerimiskeeli on rühm otsustanud kasutada?
 
-PHP, SQL ....
+HTML, SQL ....
 
 
 ##  Meeskonna ja rolli kirjeldus: 
