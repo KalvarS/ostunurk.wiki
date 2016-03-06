@@ -15,29 +15,33 @@ Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab mill
 2) Rakenduse ülesseadmine testkeskkonda (6p)
 
 ### 3. Etapp:
-1) Interaktiivne ehk rakendusesisene abiinfo (1p)
+1) Andmete salvestamine andmebaasi (1p)
+
+2) Andmebaasi andmete esitamine (1p) 
+
+3) Interaktiivne ehk rakendusesisene abiinfo (1p)
+
+4) Mitmekeelne kasutajaliides (3p)
+
+5) Veebilehe sisu esitamine kaardil (3p)
+
+### 4. Etapp:
+1) Agregeeritud andmete esitamine (1p)
 
 2) Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
 
-3) Mitmekeelne kasutajaliides (3p)
+3) CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
 
-4) Veebilehe sisu esitamine kaardil (3p)
+4) Autentimine (Facebook, Google Account) (3p)
 
 5) Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
 
-
-
-### 4. Etapp:
+### 5. Etapp:
 1) Leheosade hilisem laadimine (1p)
 
-2) Autentimine (Facebook, Google Account) (3p)
-
-
-### 5. Etapp:
 1) Pangalingi kasutamine (3p)
 
 1) Autentimine (6p)
-
 
 ### 6. Etapp:
 1) Päringute arvu ja mahu piiramine (6p)
@@ -50,5 +54,7 @@ Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab mill
 1) Päringute arvu ja mahu piiramine (6p)
 
 2) Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
+
+Muud viimased lihvimised.
 
 
