@@ -13,5 +13,5 @@ Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab mill
     
 Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti. )
 
-## 2. Etapp:
+### 2. Etapp:
 
