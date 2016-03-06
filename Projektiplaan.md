@@ -15,17 +15,22 @@ Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab mill
 2) Rakenduse ülesseadmine testkeskkonda (6p)
 
 ### 3. Etapp:
-1) Mitmekeelne kasutajaliides (3p)
+1) Interaktiivne ehk rakendusesisene abiinfo (1p)
 
-2) Veebilehe sisu esitamine kaardil (3p)
+2) Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
 
-3) Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (1p)
+3) Mitmekeelne kasutajaliides (3p)
 
-4) Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
+4) Veebilehe sisu esitamine kaardil (3p)
+
+5) Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
+
 
 
 ### 4. Etapp:
-1) Autentimine (Facebook, Google Account)
+1) Leheosade hilisem laadimine (1p)
+
+2) Autentimine (Facebook, Google Account) (3p)
 
 
 ### 5. Etapp:
@@ -42,5 +47,8 @@ Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab mill
 3) Jõudlustestid (6p)
 
 ### 7. Etapp:
+1) Päringute arvu ja mahu piiramine (6p)
+
+2) Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 
 
