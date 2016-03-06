@@ -14,4 +14,5 @@ Rollid jagunevad meeskonnas võrdselt. Täpselt ei jaga ära, et kes hakkab mill
 Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti. )
 
 ### 2. Etapp:
-
+  1) Projektiplaan (6p)
+  2) Rakenduse ülesseadmine testkeskkonda (6p)
