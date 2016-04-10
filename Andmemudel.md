@@ -1,3 +1,3 @@
-![](http://imgur.com/C3SNEgB)
+![]([img]http://i.imgur.com/C3SNEgB.gif[/img])
 
 10.04.2016
