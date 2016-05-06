@@ -26,6 +26,13 @@ http://ostunurk.cs.ut.ee/index.php/kontakt
 ![](https://i.gyazo.com/0b34bf1fa39fe9967b1c37082dcee4a8.png)
 ![](https://i.gyazo.com/86c864e1e2c9ebe714b4160b3e5d6f9a.png)
 ![](https://i.gyazo.com/5981b823c9df23d8d6370c3246a963df.png)
- 
+* Allalaetavate elementide arv: 49.
+* Allalaetavate elementide kogumaht: 451.2 kB.
+* Lehe laadimiseks kulunud aeg: ligikaudu 177 ms.
+* Pagespeed mobile 66/100 , desktop 85/100
+* Pingdom perf. grade 88/100
+
+http://ostunurk.cs.ut.ee/index.php/login
+
 
 
