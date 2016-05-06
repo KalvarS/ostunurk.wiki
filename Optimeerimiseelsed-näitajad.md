@@ -1,2 +1,31 @@
 http://ostunurk.cs.ut.ee/
 ![](https://i.gyazo.com/0201c347d33f1ce988fe00acf51f34d9.png)
+* Allalaetavate elementide arv: 12.
+* Allalaetavate elementide kogumaht: 54.8 kB.
+* Lehe laadimiseks kulunud aeg: ligikaudu 202 ms.
+* Pagespeed mobile 65/100 , desktop 84/100
+* Pingdom perf. grade 77/100 
+
+http://ostunurk.cs.ut.ee/index.php/item/Autod
+![](https://i.gyazo.com/d0aa55a722e225746708d9c6f1fd7220.png)
+* Allalaetavate elementide arv: 12.
+* Allalaetavate elementide kogumaht: 259.5 kB.
+* Lehe laadimiseks kulunud aeg: ligikaudu 150 ms.
+* Pagespeed mobile 64/100 , desktop 73/100
+* Pingdom perf. grade 87/100
+
+http://ostunurk.cs.ut.ee/index.php/item/view_advert/74
+![](https://i.gyazo.com/9d461fdb40c2f5d515947cc78991f3dc.png)
+* Allalaetavate elementide arv: 8.
+* Allalaetavate elementide kogumaht: 58.7 kB.
+* Lehe laadimiseks kulunud aeg: ligikaudu 182 ms.
+* Pagespeed mobile 69/100 , desktop 86/100
+* Pingdom perf. grade 82/100
+
+http://ostunurk.cs.ut.ee/index.php/kontakt
+![](https://gyazo.com/0b34bf1fa39fe9967b1c37082dcee4a8)
+![](https://gyazo.com/86c864e1e2c9ebe714b4160b3e5d6f9a)
+![](https://gyazo.com/5981b823c9df23d8d6370c3246a963df)
+ 
+
+
