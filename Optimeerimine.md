@@ -12,5 +12,5 @@ Eliminate render-blocking JavaScript and CSS in above-the-fold content
 * Home- mobile 81(+16) , desktop 91(+7)
 * Kategooria- mobile 78(+14) , desktop 77(+4)
 * Kuulutuse- mobile 78(+9), desktop 93(+7)
-* Kontakt- 
-* Login-
+* Kontakt- mobile 69(+3), desktop 87(+2)
+* Login- mobile 88(+19), desktop 94(+7)
