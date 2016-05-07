@@ -6,7 +6,7 @@
 * Minify CSS -
 * Minify HTML 54321
 * Optimize images -
-* Minify JavaScript 2
+* Minify JavaScript -
 
 Eliminate render-blocking JavaScript and CSS in above-the-fold content:
 * Home- mobile 81(+16) , desktop 91(+7)
