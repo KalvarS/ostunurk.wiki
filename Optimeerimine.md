@@ -1,10 +1,9 @@
 
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
 * Leverage browser caching
-* Enable compression 54321
+* Enable compression 
 * Minify CSS 54321
 * Minify HTML 54321
-* Prioritize visible content 421
 * Optimize images 4321
 * Minify JavaScript 2
 
