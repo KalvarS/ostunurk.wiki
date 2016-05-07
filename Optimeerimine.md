@@ -4,7 +4,7 @@
 * Enable compression 
 * Prioritize visible content 124
 * Minify CSS -
-* Minify HTML 54321
+* Minify HTML -------
 * Optimize images -
 * Minify JavaScript -
 
