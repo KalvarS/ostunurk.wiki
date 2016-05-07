@@ -40,14 +40,6 @@ http://ostunurk.cs.ut.ee/index.php/login
 * Pagespeed mobile 69/100 , desktop 87/100.
 * Pingdom perf. grade 82/100.
 
-http://ostunurk.cs.ut.ee/index.php/form/register
-![](https://i.gyazo.com/e629c1c3fee8b4a9b134f1b1387ba0cf.png)
-* Allalaetavate elementide arv: 6.
-* Allalaetavate elementide kogumaht: 47.4 kB.
-* Lehe laadimiseks kulunud aeg: 150 ms.
-* Pagespeed mobile 69/100 , desktop 87/100.
-* Pingdom perf. grade 82/100.
-
 
 
 
