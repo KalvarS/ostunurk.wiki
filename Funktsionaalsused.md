@@ -2,3 +2,4 @@
 2. kuulutuste muutmine
 3. kuulutuste kustutamine
 4. kuulutuste lisamine jälgimise listi
+5. kuulutuste otsimine (TODO)
