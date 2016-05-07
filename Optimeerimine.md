@@ -1,5 +1,5 @@
 
-* Eliminate render-blocking JavaScript and CSS in above-the-fold content 54321
+* Eliminate render-blocking JavaScript and CSS in above-the-fold content
 * Leverage browser caching 54321
 * Enable compression 54321
 * Minify CSS 54321
