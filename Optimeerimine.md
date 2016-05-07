@@ -20,6 +20,9 @@ Leverage broswer caching:
 * Kategooria- mobile 81(+3) , desktop 79(+2)
 * Kuulutus- mobile 90(+12) , desktop 96(+3)
 * Kontakt- mobile 70(+1) , desktop 88(+1)
+* Login- mobile 90(+2) , desktop 96(+2)
+
+Enable compression:
 
 
 
