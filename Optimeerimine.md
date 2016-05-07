@@ -8,3 +8,4 @@
 * Optimize images 4321
 * Minify JavaScript 2
 
+Eliminate render-blocking JavaScript and CSS in above-the-fold content
