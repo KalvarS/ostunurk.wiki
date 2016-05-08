@@ -2,9 +2,9 @@ Google pagespeed soovitas järgmiseid lahendusi, et optimeerida veebilehte:
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
 * Leverage browser caching
 * Enable compression 
-* Prioritize visible content 124
+* Prioritize visible content
 * Minify CSS
-* Minify HTML -------
+* Minify HTML
 * Optimize images
 * Minify JavaScript
 
@@ -42,5 +42,5 @@ Pagespeedi rating jäi samaks. Selle lahenduse võtsime kasutusele osaliselt, pa
 
 Kasutusele ei võtnud:
 * Minify html, sest samuti on arendus pooleli paljudel lehtedel ning minifitud versioon ei anna palju juurde.
-* Prioritze visible content (vaata selle deferi värgiga)
-
+* Prioritze visible content  error tuli ainult lehtedel, kus ajaxiga laeti kuulutusi. Kuna oleks pidanud struktuuri väga palju muutma siis otsustasime seda mitte teha.
+* Optimize images teatud lehtedel - Kuna meie kasutajad saavad lingiga panna pilte siis me ei saa neid optimiseerida.
