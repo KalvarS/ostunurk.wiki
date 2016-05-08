@@ -10,8 +10,8 @@ Lehtedeks kasutati:
 
 
 
-![](https://i.gyazo.com/6d115eec7e6321bdce7dacdcbf5e411a.png)
-[Suurem pilt](https://i.gyazo.com/6d115eec7e6321bdce7dacdcbf5e411a.png)
+![](https://i.gyazo.com/4b6f0a211798dfb9130f6ee53cac98a2.png)
+[Suurem pilt](https://i.gyazo.com/4b6f0a211798dfb9130f6ee53cac98a2.png)
 
-![](https://i.gyazo.com/ab2140348a70865e6d775eef20d13700.png)
-[Suurem pilt](https://i.gyazo.com/ab2140348a70865e6d775eef20d13700.png)
+![](https://i.gyazo.com/b738469312a0d896ed5d54c148ae7dd6.png)
+[Suurem pilt](https://i.gyazo.com/b738469312a0d896ed5d54c148ae7dd6.png)
