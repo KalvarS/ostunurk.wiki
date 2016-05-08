@@ -4,8 +4,8 @@ http://ostunurk.cs.ut.ee/
 http://ostunurk.cs.ut.ee/index.php/item/Autod
 ![](https://i.gyazo.com/b2102810c60e1c221e1533339de423dc.png)
 
-
-
+http://ostunurk.cs.ut.ee/index.php/item/view_advert/84
+![](https://i.gyazo.com/b04a5b98bf8d8bc8a0f47c4629674a99.png)
 
 http://ostunurk.cs.ut.ee/index.php/login
 ![](https://i.gyazo.com/2b4f007b755237792b5b34cd85162ad4.png)
