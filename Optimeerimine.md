@@ -44,12 +44,3 @@ Kasutusele ei võtnud:
 * Minify html, sest samuti on arendus pooleli paljudel lehtedel ning minifitud versioon ei anna palju juurde.
 * Prioritze visible content (vaata selle deferi värgiga)
 
-
-
-
-
-* Home-
-* Kategooria-
-* Kuulutus-
-* Kontakt-
-* Login-
