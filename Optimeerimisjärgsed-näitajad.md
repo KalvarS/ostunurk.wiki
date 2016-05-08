@@ -1,4 +1,4 @@
-http://ostunurk.cs.ut.ee/
+http://ostunurk.cs.ut.ee/ (nii sellel kui ka järgmisel pildil võtab suure osa endast piltide laadimine. Kuna kuulutuse valmistamisel saavad kasutajad lisada pildi urli siis sõltub palju ka sellest serverist, kust pilt tuleb)
 ![](https://i.gyazo.com/717f2466b3451eda319ca10dc64d0656.png)
 
 http://ostunurk.cs.ut.ee/index.php/item/Autod
