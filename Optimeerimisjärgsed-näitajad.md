@@ -7,7 +7,7 @@ http://ostunurk.cs.ut.ee/index.php/item/Autod
 http://ostunurk.cs.ut.ee/index.php/item/view_advert/92 (pidime valima teise kuulutuse, sest samaaegselt teine arendaja kustutas esialgse kuulutuse ära, mõlemad kuulutused olid ilma pildita, seega tulemus peaks olema suhteliselt sama)
 ![](https://i.gyazo.com/69799046ca4103afc5d4ff28b214d2e5.png)
 
-http://ostunurk.cs.ut.ee/index.php/kontakt
+http://ostunurk.cs.ut.ee/index.php/kontakt (siin lehel suutsime küll google pagespeedi reitingut paremaks teha veidike teise lahendusega, aga tänu sellele läks laadimisaeg hoopis suuremaks)
 ![](https://i.gyazo.com/5c43ee62729858dbd1685419e74258b9.png)
 ![](https://i.gyazo.com/4685d51fddb9cc7dc4d0301256d584c5.png)
 ![](https://i.gyazo.com/8c7c9974cbdaf8414f0d95cc25a96b70.png)
