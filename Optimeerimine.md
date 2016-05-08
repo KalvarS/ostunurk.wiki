@@ -32,7 +32,7 @@ Enable compression:
 * Login- mobile +1, desktop +1
 
 Optimize images:
-*Kategooria - mobile +2, desktop +3
+* Kategooria - mobile +2, desktop +3
 
 Minify CSS:
 Pagespeedi rating jäi samaks.
@@ -41,8 +41,8 @@ Minify JavaScript:
 Pagespeedi rating jäi samaks. Selle lahenduse võtsime kasutusele osaliselt, paari javascripti failiga, millega arendus on pooleli jätsime algsele kujule.
 
 Kasutusele ei võtnud:
-*Minify html, sest samuti on arendus pooleli paljudel lehtedel ning minifitud versioon ei anna palju juurde.
-*Prioritze visible content (vaata selle deferi värgiga)
+* Minify html, sest samuti on arendus pooleli paljudel lehtedel ning minifitud versioon ei anna palju juurde.
+* Prioritze visible content (vaata selle deferi värgiga)
 
 
 
