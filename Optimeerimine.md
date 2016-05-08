@@ -1,12 +1,14 @@
-
+Google pagespeed soovitas järgmiseid lahendusi, et optimeerida veebilehte:
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
 * Leverage browser caching
 * Enable compression 
 * Prioritize visible content 124
-* Minify CSS -
+* Minify CSS
 * Minify HTML -------
-* Optimize images -
-* Minify JavaScript -
+* Optimize images
+* Minify JavaScript
+
+Nendest kasutusele võtsime järgmised:
 
 Eliminate render-blocking JavaScript and CSS in above-the-fold content:
 * Home- mobile 81(+16) , desktop 91(+7)
@@ -28,6 +30,19 @@ Enable compression:
 * Kuulutus- mobile 91(+1) ,desktop 97(+1)
 * Kontakt- mobile 71(+1) , desktop 89(+1)
 * Login- mobile 91(+1), desktop 97(+1)
+
+Optimize images:
+...
+
+Minify CSS:
+Pagespeedi rating jäi samaks.
+
+Minify JavaScript:
+Pagespeedi rating jäi samaks. Selle lahenduse võtsime kasutusele osaliselt, paari javascripti failiga, millega arendus on pooleli jätsime algsele kujule.
+
+Kasutusele ei võtnud:
+Minify html, sest samuti on arendus pooleli paljudel lehtedel ning minifitud versioon ei anna palju juurde.
+Prioritze visible content (vaata selle deferi värgiga)
 
 
 
