@@ -4,7 +4,7 @@ http://ostunurk.cs.ut.ee/
 http://ostunurk.cs.ut.ee/index.php/item/Autod
 ![](https://i.gyazo.com/b2102810c60e1c221e1533339de423dc.png)
 
-http://ostunurk.cs.ut.ee/index.php/item/view_advert/84
+http://ostunurk.cs.ut.ee/index.php/item/view_advert/84 (pidime valima teise kuulutuse, sest samaaegselt teine arendaja kustutas esialgse kuulutuse ära, mõlemad kuulutused olid ilma pildita, seega tulemus peaks olema suhteliselt sama)
 ![](https://i.gyazo.com/b04a5b98bf8d8bc8a0f47c4629674a99.png)
 
 http://ostunurk.cs.ut.ee/index.php/login
